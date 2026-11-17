@@ -1,0 +1,17 @@
+# Containerlab generated files
+clab-*/
+.tls/
+.state.clab.yaml
+state.clab.yaml
+ansible-inventory.yml
+nornir-simple-inventory.yml
+topology-data.json
+authorized_keys
+
+# Private keys and certificates
+*.key
+*.pem
+
+# Python
+.venv/
+__pycache__/
