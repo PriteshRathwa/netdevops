@@ -25,6 +25,7 @@ Automate the collection and backup of running configurations from multiple FRRou
 ## Tasks Completed
 
 1. Verified the existing Containerlab topology.
+
 2. Established SSH connections to R1 and R2.
 3. Used Netmiko to execute FRRouting commands remotely.
 4. Retrieved running configurations using `show running-config`.
@@ -56,6 +57,23 @@ day-05/
 │       └── running_config_<timestamp>.cfg
 └── README.md
 ```
+## Screenshots
+
+### 1. Running Containerlab Nodes
+![Running containers](screenshots/containers.png)
+
+### 2. Configuration Backup Execution
+![Backup execution](screenshots/backup-execution.png)
+
+### 3. Generated Backup Files
+![Backup files](screenshots/backup-files.png)
+
+### 4. R1 Running Configuration
+![R1 configuration](screenshots/r1-config.png)
+
+### 5. R2 Running Configuration
+![R2 configuration](screenshots/r2-config.png)
+
 
 ## Configuration Verification
 
