@@ -57,6 +57,12 @@ day-04/
 │   │   └── routing_table_<timestamp>.txt
 │   └── R2/
 │       └── routing_table_<timestamp>.txt
+├── screenshots/
+│   ├── topology.png
+│   ├── containers.png
+│   ├── ssh-connectivity.png
+│   ├── automation-output.png
+│   └── backup-files.png
 └── README.md
 ```
 
@@ -74,13 +80,35 @@ The routing tables contain the expected connected and static routes.
 - R1: Static route to `192.168.2.0/24` via `10.0.12.2`.
 - R2: Static route to `192.168.1.0/24` via `10.0.12.1`.
 
+## Screenshots
+
+### 1. Containerlab Network Topology
+
+![Containerlab topology](screenshots/topology.png)
+
+### 2. Running Containers
+
+![Running containers](screenshots/containers.png)
+
+### 3. SSH Connectivity to R1 and R2
+
+![SSH connectivity](screenshots/ssh-connectivity.png)
+
+### 4. Multi-Device Automation Execution
+
+![Automation output](screenshots/automation-output.png)
+
+### 5. Generated Routing Table Backups
+
+![Backup files](screenshots/backup-files.png)
+
 ## Learning Outcomes
 
 - Understanding multi-device network automation.
 - Using Netmiko for SSH-based network management.
 - Automating command execution across multiple routers.
 - Generating timestamped network data backups.
-- Implementing basic error handling in network automation scripts.
+- Implementing basic error handling in automation scripts.
 
 ## Scope and Limitations
 
