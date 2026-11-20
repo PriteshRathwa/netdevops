@@ -1,0 +1,12 @@
+
+===== R1 =====
+PASS: eth1 expected IP 192.168.1.1/24
+PASS: eth2 expected IP 10.0.12.1/30
+FAIL: ip route 192.168.2.0/24 10.0.12.2
+
+===== R2 =====
+PASS: eth1 expected IP 10.0.12.2/30
+PASS: eth2 expected IP 192.168.2.1/24
+PASS: ip route 192.168.1.0/24 10.0.12.1
+
+Overall Validation: FAIL
