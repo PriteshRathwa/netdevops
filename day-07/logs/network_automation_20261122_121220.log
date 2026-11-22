@@ -1,0 +1,15 @@
+2026-11-22 12:12:20,699 | INFO | Network automation toolkit started
+2026-11-22 12:12:20,699 | INFO | Logging initialized successfully
+2026-11-22 12:12:20,699 | INFO | Router inventory loaded: R1, R2
+2026-11-22 12:12:20,700 | INFO | Connecting to R1 (172.20.20.4)...
+2026-11-22 12:12:20,720 | INFO | Connected (version 2.0, client OpenSSH_10.0)
+2026-11-22 12:12:20,779 | INFO | Authentication (publickey) successful!
+2026-11-22 12:12:21,016 | INFO | Successfully connected to R1
+2026-11-22 12:12:21,016 | INFO | R1 connection test successful
+2026-11-22 12:12:21,017 | INFO | Disconnected from R1
+2026-11-22 12:12:21,017 | INFO | Connecting to R2 (172.20.20.5)...
+2026-11-22 12:12:21,021 | INFO | Connected (version 2.0, client OpenSSH_10.0)
+2026-11-22 12:12:21,078 | INFO | Authentication (publickey) successful!
+2026-11-22 12:12:21,315 | INFO | Successfully connected to R2
+2026-11-22 12:12:21,315 | INFO | R2 connection test successful
+2026-11-22 12:12:21,315 | INFO | Disconnected from R2

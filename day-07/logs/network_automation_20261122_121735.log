@@ -1,0 +1,17 @@
+2026-11-22 12:17:35,184 | INFO | Network automation toolkit started
+2026-11-22 12:17:35,184 | INFO | Logging initialized successfully
+2026-11-22 12:17:35,185 | INFO | Router inventory loaded: R1, R2
+2026-11-22 12:17:35,185 | INFO | Connecting to R1 (172.20.20.4)...
+2026-11-22 12:17:35,190 | INFO | Connected (version 2.0, client OpenSSH_10.0)
+2026-11-22 12:17:35,251 | INFO | Authentication (publickey) successful!
+2026-11-22 12:17:35,487 | INFO | Successfully connected to R1
+2026-11-22 12:17:35,487 | INFO | R1: Executing command: vtysh -c 'show ip route'
+2026-11-22 12:17:35,595 | INFO | R1: Command executed successfully
+2026-11-22 12:17:35,595 | INFO | Disconnected from R1
+2026-11-22 12:17:35,595 | INFO | Connecting to R2 (172.20.20.5)...
+2026-11-22 12:17:35,599 | INFO | Connected (version 2.0, client OpenSSH_10.0)
+2026-11-22 12:17:35,653 | INFO | Authentication (publickey) successful!
+2026-11-22 12:17:35,887 | INFO | Successfully connected to R2
+2026-11-22 12:17:35,887 | INFO | R2: Executing command: vtysh -c 'show ip route'
+2026-11-22 12:17:35,995 | INFO | R2: Command executed successfully
+2026-11-22 12:17:35,995 | INFO | Disconnected from R2

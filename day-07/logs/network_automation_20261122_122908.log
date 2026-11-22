@@ -1,0 +1,19 @@
+2026-11-22 12:29:08,136 | INFO | Network automation toolkit started
+2026-11-22 12:29:08,136 | INFO | Logging initialized successfully
+2026-11-22 12:29:08,136 | INFO | Router inventory loaded: R1, R2
+2026-11-22 12:29:08,136 | INFO | Connecting to R1 (172.20.20.4)...
+2026-11-22 12:29:08,142 | INFO | Connected (version 2.0, client OpenSSH_10.0)
+2026-11-22 12:29:08,202 | INFO | Authentication (publickey) successful!
+2026-11-22 12:29:08,440 | INFO | Successfully connected to R1
+2026-11-22 12:29:08,440 | INFO | R1: Executing command: vtysh -c 'show running-config'
+2026-11-22 12:29:08,547 | INFO | R1: Command executed successfully
+2026-11-22 12:29:08,548 | INFO | R1: Configuration backup saved to backups/R1/running_config_20261122_122908.cfg
+2026-11-22 12:29:08,548 | INFO | Disconnected from R1
+2026-11-22 12:29:08,548 | INFO | Connecting to R2 (172.20.20.5)...
+2026-11-22 12:29:08,553 | INFO | Connected (version 2.0, client OpenSSH_10.0)
+2026-11-22 12:29:08,613 | INFO | Authentication (publickey) successful!
+2026-11-22 12:29:08,849 | INFO | Successfully connected to R2
+2026-11-22 12:29:08,849 | INFO | R2: Executing command: vtysh -c 'show running-config'
+2026-11-22 12:29:08,973 | INFO | R2: Command executed successfully
+2026-11-22 12:29:08,973 | INFO | R2: Configuration backup saved to backups/R2/running_config_20261122_122908.cfg
+2026-11-22 12:29:08,974 | INFO | Disconnected from R2
