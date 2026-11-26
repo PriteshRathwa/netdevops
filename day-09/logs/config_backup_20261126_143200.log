@@ -1,0 +1,16 @@
+2026-11-26 14:32:00,780 | INFO | Configuration backup started
+2026-11-26 14:32:00,780 | INFO | Router inventory loaded: R1, R2
+2026-11-26 14:32:00,780 | INFO | Connecting to R1 (172.20.20.4)...
+2026-11-26 14:32:00,785 | INFO | Connected (version 2.0, client OpenSSH_10.0)
+2026-11-26 14:32:00,840 | INFO | Authentication (publickey) successful!
+2026-11-26 14:32:01,075 | INFO | Connected to R1 successfully
+2026-11-26 14:32:01,183 | INFO | R1: Backup saved to backups/R1/running_config_20261126_143201.cfg
+2026-11-26 14:32:01,183 | INFO | Disconnected from R1
+2026-11-26 14:32:01,183 | INFO | Connecting to R2 (172.20.20.5)...
+2026-11-26 14:32:01,187 | INFO | Connected (version 2.0, client OpenSSH_10.0)
+2026-11-26 14:32:01,242 | INFO | Authentication (publickey) successful!
+2026-11-26 14:32:01,476 | INFO | Connected to R2 successfully
+2026-11-26 14:32:01,584 | INFO | R2: Backup saved to backups/R2/running_config_20261126_143201.cfg
+2026-11-26 14:32:01,584 | INFO | Disconnected from R2
+2026-11-26 14:32:01,584 | INFO | Backup summary: 2 successful, 0 failed
+2026-11-26 14:32:01,584 | INFO | All router backups completed successfully
