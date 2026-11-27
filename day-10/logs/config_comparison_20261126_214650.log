@@ -1,0 +1,21 @@
+2026-11-26 21:46:50,796 | INFO | Configuration comparison started
+2026-11-26 21:46:50,796 | INFO | R1 | Latest backup: backups/R1/running_config_20261126_143534.cfg
+2026-11-26 21:46:50,796 | INFO | R1 | Connecting to 172.20.20.4
+2026-11-26 21:46:50,801 | INFO | Connected (version 2.0, client OpenSSH_10.0)
+2026-11-26 21:46:50,855 | INFO | Authentication (publickey) successful!
+2026-11-26 21:46:51,092 | INFO | R1 | Connected successfully
+2026-11-26 21:46:51,226 | INFO | R1 | Running configuration retrieved
+2026-11-26 21:46:51,226 | INFO | R1 | Disconnected
+2026-11-26 21:46:51,226 | INFO | R1 | No configuration changes detected
+2026-11-26 21:46:51,226 | INFO | R1 | Report saved to reports/R1_comparison_20261126_214651.txt
+2026-11-26 21:46:51,226 | INFO | R2 | Latest backup: backups/R2/running_config_20261126_143535.cfg
+2026-11-26 21:46:51,226 | INFO | R2 | Connecting to 172.20.20.5
+2026-11-26 21:46:51,230 | INFO | Connected (version 2.0, client OpenSSH_10.0)
+2026-11-26 21:46:51,285 | INFO | Authentication (publickey) successful!
+2026-11-26 21:46:51,523 | INFO | R2 | Connected successfully
+2026-11-26 21:46:51,632 | INFO | R2 | Running configuration retrieved
+2026-11-26 21:46:51,632 | INFO | R2 | Disconnected
+2026-11-26 21:46:51,632 | INFO | R2 | No configuration changes detected
+2026-11-26 21:46:51,632 | INFO | R2 | Report saved to reports/R2_comparison_20261126_214651.txt
+2026-11-26 21:46:51,632 | INFO | Comparison summary: 2 successful, 0 failed
+2026-11-26 21:46:51,632 | INFO | All router comparisons completed successfully
