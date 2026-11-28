@@ -1,0 +1,17 @@
+2026-11-27 23:18:40,404 | INFO | Paramiko automation started
+2026-11-27 23:18:40,405 | INFO | Connecting to R1 (172.20.20.4)
+2026-11-27 23:18:40,413 | INFO | Connected (version 2.0, client OpenSSH_10.0)
+2026-11-27 23:18:40,470 | INFO | Authentication (publickey) successful!
+2026-11-27 23:18:40,470 | INFO | Connected to R1 successfully
+2026-11-27 23:18:40,470 | INFO | R1: Retrieving running configuration
+2026-11-27 23:18:40,524 | INFO | R1: Backup saved to backups/R1/running_config_20261127_231840.cfg
+2026-11-27 23:18:40,524 | INFO | Disconnected from R1
+2026-11-27 23:18:40,524 | INFO | Connecting to R2 (172.20.20.5)
+2026-11-27 23:18:40,528 | INFO | Connected (version 2.0, client OpenSSH_10.0)
+2026-11-27 23:18:40,583 | INFO | Authentication (publickey) successful!
+2026-11-27 23:18:40,583 | INFO | Connected to R2 successfully
+2026-11-27 23:18:40,583 | INFO | R2: Retrieving running configuration
+2026-11-27 23:18:40,638 | INFO | R2: Backup saved to backups/R2/running_config_20261127_231840.cfg
+2026-11-27 23:18:40,638 | INFO | Disconnected from R2
+2026-11-27 23:18:40,638 | INFO | Backup summary: 2 successful, 0 failed
+2026-11-27 23:18:40,638 | INFO | All router backups completed successfully
