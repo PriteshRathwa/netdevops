@@ -1,0 +1,59 @@
+Router: R2
+Timestamp: 20261129_213941
+
+============================================================
+RUNNING CONFIGURATION
+============================================================
+Building configuration...
+
+Current configuration:
+!
+frr version 10.7.1_git
+frr defaults traditional
+hostname r2
+service integrated-vtysh-config
+!
+ip route 192.168.1.0/24 10.0.12.1
+!
+interface eth1
+ ip address 10.0.12.2/30
+exit
+!
+interface eth2
+ ip address 192.168.2.1/24
+exit
+!
+router pim
+ no autorp discovery
+exit
+!
+end
+
+============================================================
+ROUTING TABLE
+============================================================
+Codes: K - kernel route, C - connected, L - local, S - static,
+       R - RIP, O - OSPF, I - IS-IS, B - BGP, E - EIGRP, N - NHRP,
+       T - Table, v - VNC, V - VNC-Direct, A - Babel, F - PBR,
+       f - OpenFabric, t - Table-Direct,
+       > - selected route, * - FIB route, q - queued, r - rejected, b - backup
+       t - trapped, o - offload failure
+
+IPv4 unicast VRF default:
+C>* 172.20.20.0/24 is directly connected, eth0, weight 1, 00:52:04
+L>* 172.20.20.5/32 is directly connected, eth0, weight 1, 00:52:04
+
+============================================================
+INTERFACE INFORMATION
+============================================================
+Interface       Status  VRF             Addresses
+---------       ------  ---             ---------
+eth0            up      default         172.20.20.5/24
+                                        + 3fff:172:20:20::5/64
+eth1            down    default         
+eth2            down    default         
+lo              up      default         
+pim6reg         up      default         
+pimreg          up      default         
+
+
