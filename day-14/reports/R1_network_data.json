@@ -1,0 +1,26 @@
+{
+    "router": "R1",
+    "interfaces": [
+        "Interface       Status  VRF             Addresses",
+        "---------       ------  ---             ---------",
+        "eth0            up      default         172.20.20.4/24",
+        "                                        + 3fff:172:20:20::4/64",
+        "eth1            down    default         ",
+        "eth2            down    default         ",
+        "lo              up      default         ",
+        "pim6reg         up      default         ",
+        "pimreg          up      default         "
+    ],
+    "routing_table": [
+        "Codes: K - kernel route, C - connected, L - local, S - static,",
+        "       R - RIP, O - OSPF, I - IS-IS, B - BGP, E - EIGRP, N - NHRP,",
+        "       T - Table, v - VNC, V - VNC-Direct, A - Babel, F - PBR,",
+        "       f - OpenFabric, t - Table-Direct,",
+        "       > - selected route, * - FIB route, q - queued, r - rejected, b - backup",
+        "       t - trapped, o - offload failure",
+        "",
+        "IPv4 unicast VRF default:",
+        "C>* 172.20.20.0/24 is directly connected, eth0, weight 1, 01:39:24",
+        "L>* 172.20.20.4/32 is directly connected, eth0, weight 1, 01:39:24"
+    ]
+}
