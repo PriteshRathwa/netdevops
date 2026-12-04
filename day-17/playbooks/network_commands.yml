@@ -1,0 +1,40 @@
+
+---
+- name: Day 17 - Network Information Collection
+  hosts: routers
+  gather_facts: false
+
+  tasks:
+    - name: Collect network device information
+      ansible.netcommon.cli_command:
+        command: "{{ item.command }}"
+      loop:
+        - { name: version, command: "show version" }
+        - { name: interfaces, command: "show interface brief" }
+        - { name: routes, command: "show ip route" }
+      register: network_output
+
+    - name: Display collected network information
+      ansible.builtin.debug:
+        msg: "{{ item.item.name }}: {{ item.stdout_lines }}"
+      loop: "{{ network_output.results }}"
+
+    - name: Generate router network report
+      ansible.builtin.copy:
+        content: "{{ lookup('template', '../templates/network_report.j2') }}"
+        dest: "{{ playbook_dir }}/../reports/{{ inventory_hostname }}.txt"
+      delegate_to: localhost
+
+    - name: Validate report files
+      ansible.builtin.stat:
+        path: "{{ playbook_dir }}/../reports/{{ inventory_hostname }}.txt"
+      delegate_to: localhost
+      register: report_status
+
+    - name: Verify report generation
+      ansible.builtin.assert:
+        that:
+          - report_status.stat.exists
+          - report_status.stat.size > 0
+        success_msg: "{{ inventory_hostname }} report generated successfully"
+        fail_msg: "{{ inventory_hostname }} report generation failed"
