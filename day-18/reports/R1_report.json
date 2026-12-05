@@ -1,0 +1,48 @@
+{
+    "interfaces": {
+        "eth0": {
+            "addresses": [
+                "172.20.20.4/24",
+                "3fff:172:20:20::4/64",
+                "fe80::fc6a:60ff:fe7c:755c/64"
+            ],
+            "status": "up",
+            "vrfName": "default"
+        },
+        "eth1": {
+            "addresses": [
+                "192.168.1.1/24"
+            ],
+            "status": "down",
+            "vrfName": "default"
+        },
+        "eth2": {
+            "addresses": [
+                "10.0.12.1/30"
+            ],
+            "status": "down",
+            "vrfName": "default"
+        },
+        "lo": {
+            "addresses": [
+                "10.10.10.1/32"
+            ],
+            "status": "up",
+            "vrfName": "default"
+        },
+        "pim6reg": {
+            "addresses": [],
+            "status": "up",
+            "vrfName": "default"
+        },
+        "pimreg": {
+            "addresses": [],
+            "status": "up",
+            "vrfName": "default"
+        }
+    },
+    "loopback_ip": "10.10.10.1/32",
+    "router": "R1",
+    "timestamp": "2026-12-05 16:24:26 UTC",
+    "verification": "successful"
+}

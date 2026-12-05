@@ -1,0 +1,51 @@
+---
+- name: Day 18 - Configure FRRouting Routers
+  hosts: routers
+  gather_facts: false
+
+  tasks:
+    - name: Configure loopback interface
+      ansible.netcommon.cli_config:
+        config: |
+          interface lo
+           ip address {{ router_configs[inventory_hostname].loopback_ip }}
+
+    - name: Retrieve structured interface information
+      ansible.netcommon.cli_command:
+        command: show interface brief json
+      register: interface_output
+
+    - name: Validate loopback IP address
+      ansible.builtin.assert:
+        that:
+          - router_configs[inventory_hostname].loopback_ip in interface_output.json['lo'].addresses
+        success_msg: "{{ inventory_hostname }} loopback configuration verified"
+        fail_msg: "{{ inventory_hostname }} loopback configuration verification failed"
+
+    - name: Generate structured router report
+      ansible.builtin.copy:
+        content: "{{ {
+          'router': inventory_hostname,
+          'loopback_ip': router_configs[inventory_hostname].loopback_ip,
+          'verification': 'successful',
+          'interfaces': interface_output.json,
+          'timestamp': now(utc=true, fmt='%Y-%m-%d %H:%M:%S UTC')
+        } | to_nice_json }}"
+        dest: "{{ playbook_dir }}/../reports/{{ inventory_hostname }}_report.json"
+      delegate_to: localhost
+      become: false
+
+    - name: Verify report generation
+      ansible.builtin.stat:
+        path: "{{ playbook_dir }}/../reports/{{ inventory_hostname }}_report.json"
+      delegate_to: localhost
+      become: false
+      register: report_status
+
+    - name: Confirm report generation
+      ansible.builtin.assert:
+        that:
+          - report_status.stat.exists
+          - report_status.stat.size > 0
+        success_msg: "{{ inventory_hostname }} report generated successfully"
+        fail_msg: "{{ inventory_hostname }} report generation failed"
