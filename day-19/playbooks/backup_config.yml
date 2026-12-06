@@ -1,0 +1,36 @@
+
+---
+- name: Day 19 - Router Configuration Backups
+  hosts: routers
+  gather_facts: false
+
+  tasks:
+    - name: Generate backup timestamp
+      ansible.builtin.set_fact:
+        backup_timestamp: "{{ lookup('pipe', 'date +%Y%m%d_%H%M%S') }}"
+
+    - name: Retrieve running configuration
+      ansible.netcommon.cli_command:
+        command: show running-config
+      register: running_config
+
+    - name: Save configuration backup
+      ansible.builtin.copy:
+        content: "{{ running_config.stdout }}\n"
+        dest: "{{ playbook_dir }}/../backups/{{ inventory_hostname }}/{{ inventory_hostname }}_running_{{ backup_timestamp }}.cfg"
+        mode: '0644'
+      delegate_to: localhost
+
+    - name: Verify backup file
+      ansible.builtin.stat:
+        path: "{{ playbook_dir }}/../backups/{{ inventory_hostname }}/{{ inventory_hostname }}_running_{{ backup_timestamp }}.cfg"
+      register: backup_file
+      delegate_to: localhost
+
+    - name: Confirm backup generation
+      ansible.builtin.assert:
+        that:
+          - backup_file.stat.exists
+          - backup_file.stat.size > 0
+        success_msg: "{{ inventory_hostname }} backup generated successfully"
+        fail_msg: "{{ inventory_hostname }} backup generation failed"
