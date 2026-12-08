@@ -1,0 +1,7 @@
+---
+hostname: R3
+device_role: core_switch
+
+interfaces:
+  - name: Ethernet1/1
+    description: NetDevOps Managed Interface

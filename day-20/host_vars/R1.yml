@@ -1,0 +1,7 @@
+---
+hostname: R1
+device_role: edge_router
+
+interfaces:
+  - name: GigabitEthernet0/0/0/0
+    description: NetDevOps Managed Interface

@@ -1,0 +1,20 @@
+---
+- name: Generate multi-vendor configurations
+  hosts: cisco
+  gather_facts: false
+
+  tasks:
+    - name: Generate device configuration
+      ansible.builtin.template:
+        src: "{{ playbook_dir }}/../templates/{{ template_file }}"
+        dest: "{{ playbook_dir }}/../generated/{{ inventory_hostname }}.cfg"
+      delegate_to: localhost
+      vars:
+        template_file: >-
+          {{ 'iosxr_config.j2' if ansible_network_os == 'iosxr'
+             else 'ios_config.j2' if ansible_network_os == 'ios'
+             else 'nxos_config.j2' }}
+
+    - name: Display generated configuration
+      ansible.builtin.debug:
+        msg: "Generated configuration for {{ inventory_hostname }}"

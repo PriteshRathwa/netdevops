@@ -1,0 +1,44 @@
+---
+- name: Discover interfaces on Cisco IOS XR
+  hosts: iosxr
+  gather_facts: false
+
+  tasks:
+    - name: Show interfaces
+      ansible.netcommon.cli_command:
+        command: show ipv4 interface brief
+      register: output
+
+    - name: Display interfaces
+      ansible.builtin.debug:
+        var: output.stdout
+
+
+- name: Discover interfaces on Cisco IOS
+  hosts: ios
+  gather_facts: false
+
+  tasks:
+    - name: Show interfaces
+      ansible.netcommon.cli_command:
+        command: show ip interface brief
+      register: output
+
+    - name: Display interfaces
+      ansible.builtin.debug:
+        var: output.stdout
+
+
+- name: Discover interfaces on Cisco NX-OS
+  hosts: nxos
+  gather_facts: false
+
+  tasks:
+    - name: Show interfaces
+      ansible.netcommon.cli_command:
+        command: show interface brief
+      register: output
+
+    - name: Display interfaces
+      ansible.builtin.debug:
+        var: output.stdout

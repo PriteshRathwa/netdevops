@@ -1,0 +1,27 @@
+---
+- name: Deploy configurations to Cisco IOS XR
+  hosts: iosxr
+  gather_facts: false
+
+  tasks:
+    - name: Deploy R1 configuration
+      cisco.iosxr.iosxr_config:
+        src: "{{ playbook_dir }}/../generated/{{ inventory_hostname }}.cfg"
+
+- name: Deploy configurations to Cisco IOS
+  hosts: ios
+  gather_facts: false
+
+  tasks:
+    - name: Deploy R2 configuration
+      cisco.ios.ios_config:
+        src: "{{ playbook_dir }}/../generated/{{ inventory_hostname }}.cfg"
+
+- name: Deploy configurations to Cisco NX-OS
+  hosts: nxos
+  gather_facts: false
+
+  tasks:
+    - name: Deploy R3 configuration
+      cisco.nxos.nxos_config:
+        src: "{{ playbook_dir }}/../generated/{{ inventory_hostname }}.cfg"
