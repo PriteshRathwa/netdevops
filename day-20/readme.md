@@ -106,11 +106,21 @@ The workflow separates inventory data, templates, configuration generation, and 
   <img src="./screenshots/day-20.gif" alt="Day 20 full lab" width="900">
 </p>
 
+<p align="center">
+  <a href="https://github.com/PriteshRathwa/netdevops/blob/main/day-20/screenshots/day-20.mp4">▶ Watch the Complete lab video (MP4)</a>
+</p>
+
 <h1 align="center">DEPLOYMENT EXECUTION ONLY</h1>
 
 <p align="center">
   <img src="./screenshots/deployment_only.gif" alt="Deployment execution" width="900">
 </p>
+
+<p align="center">
+  <a href="https://github.com/PriteshRathwa/netdevops/blob/main/day-20/screenshots/deployment_only.mp4">▶ Watch the deployment video (MP4)</a>
+</p>
+
+
 
 ### R1 DESCRIPTION BEFORE & AFTER DEPLOYMENT
 
