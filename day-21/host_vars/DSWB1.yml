@@ -1,0 +1,13 @@
+---
+department:
+  vlan_id: 30
+  name: DEPT_ENG
+  gateway: 172.16.30.1
+  network: 172.16.30.0
+uplink_network: 172.16.31.0
+access_interface: GigabitEthernet0/1
+connected_host: desktop-2
+
+interfaces:
+  - name: GigabitEthernet0/0
+    description: UPLINK-TO-CSW-B

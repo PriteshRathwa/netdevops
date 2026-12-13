@@ -1,0 +1,15 @@
+---
+- name: Verify connectivity to all Cisco devices
+  hosts: cisco
+  gather_facts: false
+
+  tasks:
+    - name: Run 'show version' to test SSH and CLI access
+      cisco.ios.ios_command:
+        commands:
+          - show version | include uptime
+      register: uptime_output
+
+    - name: Display device uptime confirmation
+      ansible.builtin.debug:
+        msg: "{{ inventory_hostname }} is reachable -> {{ uptime_output.stdout[0] }}"

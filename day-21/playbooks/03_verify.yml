@@ -1,0 +1,46 @@
+---
+- name: Stage 3 - Configuration Verification
+  hosts: cisco
+  gather_facts: false
+
+  tasks:
+    - name: Validate Intended Configuration & Interface Settings
+      block:
+        - name: Check hostname and interface descriptions
+          cisco.ios.ios_command:
+            commands:
+              - show running-config | include ^hostname
+              - show interfaces description
+          register: common_verify
+
+        - name: Assert hostname matches inventory
+          ansible.builtin.assert:
+            that:
+              - "'hostname ' + inventory_hostname in common_verify.stdout[0]"
+            fail_msg: "Hostname mismatch"
+
+        - name: Verify department VLAN, SVI, and access interface description on switches
+          cisco.ios.ios_command:
+            commands:
+              - "show vlan id {{ department.vlan_id }}"
+              - "show ip interface brief | include Vlan{{ department.vlan_id }}"
+          register: switch_verify
+          when: "'dist_switches' in group_names"
+
+        - name: Assert department VLAN active, SVI up, and access port description applied
+          ansible.builtin.assert:
+            that:
+              - "'active' in switch_verify.stdout[0]"
+              - "'up' in switch_verify.stdout[1]"
+              - "department.name in common_verify.stdout[1]"
+            fail_msg: "VLAN, SVI, or interface description verification failed"
+          when: "'dist_switches' in group_names"
+
+        - name: Record verification status as PASS
+          ansible.builtin.set_fact:
+            verify_status: "PASS"
+
+      rescue:
+        - name: Record verification status as FAIL
+          ansible.builtin.set_fact:
+            verify_status: "FAIL ({{ ansible_failed_result.msg | default('Assertion failed') }})"

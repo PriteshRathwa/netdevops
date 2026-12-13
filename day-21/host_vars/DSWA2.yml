@@ -1,0 +1,14 @@
+---
+department:
+  vlan_id: 20
+  name: DEPT_FINANCE
+  gateway: 172.16.20.1
+  network: 172.16.20.0
+uplink_network: 172.16.21.0
+access_interface: GigabitEthernet0/1
+connected_host: desktop-1
+
+
+interfaces:
+  - name: GigabitEthernet0/0
+    description: UPLINK-TO-CSW-A

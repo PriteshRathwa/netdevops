@@ -1,0 +1,1395 @@
+annotations: []
+nodes:
+  - boot_disk_size: null
+    configuration:
+      - name: iosxe_config.txt
+        content: "Building configuration...\n\nCurrent configuration : 5902 bytes\n\
+          !\n! Last configuration change at 17:23:44 UTC Fri Dec 11 2026\n!\nversion\
+          \ 17.15\nservice timestamps debug datetime msec\nservice timestamps log\
+          \ datetime msec\nplatform qfp utilization monitor load 80\nplatform sslvpn\
+          \ use-pd\nplatform console serial\n!\nhostname CSW-A\n!\nboot-start-marker\n\
+          boot-end-marker\n!\n!\nlogging buffered 16384 informational\nno logging\
+          \ console\nno aaa new-model\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\nno ip domain\
+          \ lookup\nip domain name lab.local\n!\n!\n!\nlogin on-success log\n!\n!\n\
+          subscriber templating\n!\n!\n!\ncrypto pki trustpoint SLA-TrustPoint\n enrollment\
+          \ pkcs12\n revocation-check crl\n hash sha512\n!\ncrypto pki trustpoint\
+          \ TP-self-signed-2180772367\n enrollment selfsigned\n subject-name cn=IOS-Self-Signed-Certificate-2180772367\n\
+          \ revocation-check none\n rsakeypair TP-self-signed-2180772367\n hash sha512\n\
+          !\n!\ncrypto pki certificate chain SLA-TrustPoint\n certificate ca 01\n\
+          \  30820321 30820209 A0030201 02020101 300D0609 2A864886 F70D0101 0B050030\n\
+          \  32310E30 0C060355 040A1305 43697363 6F312030 1E060355 04031317 43697363\n\
+          \  6F204C69 63656E73 696E6720 526F6F74 20434130 1E170D31 33303533 30313934\n\
+          \  3834375A 170D3338 30353330 31393438 34375A30 32310E30 0C060355 040A1305\n\
+          \  43697363 6F312030 1E060355 04031317 43697363 6F204C69 63656E73 696E6720\n\
+          \  526F6F74 20434130 82012230 0D06092A 864886F7 0D010101 05000382 010F0030\n\
+          \  82010A02 82010100 A6BCBD96 131E05F7 145EA72C 2CD686E6 17222EA1 F1EFF64D\n\
+          \  CBB4C798 212AA147 C655D8D7 9471380D 8711441E 1AAF071A 9CAE6388 8A38E520\n\
+          \  1C394D78 462EF239 C659F715 B98C0A59 5BBB5CBD 0CFEBEA3 700A8BF7 D8F256EE\n\
+          \  4AA4E80D DB6FD1C9 60B1FD18 FFC69C96 6FA68957 A2617DE7 104FDC5F EA2956AC\n\
+          \  7390A3EB 2B5436AD C847A2C5 DAB553EB 69A9A535 58E9F3E3 C0BD23CF 58BD7188\n\
+          \  68E69491 20F320E7 948E71D7 AE3BCC84 F10684C7 4BC8E00F 539BA42B 42C68BB7\n\
+          \  C7479096 B4CB2D62 EA2F505D C7B062A4 6811D95B E8250FC4 5D5D5FB8 8F27D191\n\
+          \  C55F0D76 61F9A4CD 3D992327 A8BB03BD 4E6D7069 7CBADF8B DF5F4368 95135E44\n\
+          \  DFC7C6CF 04DD7FD1 02030100 01A34230 40300E06 03551D0F 0101FF04 04030201\n\
+          \  06300F06 03551D13 0101FF04 05300301 01FF301D 0603551D 0E041604 1449DC85\n\
+          \  4B3D31E5 1B3E6A17 606AF333 3D3B4C73 E8300D06 092A8648 86F70D01 010B0500\n\
+          \  03820101 00507F24 D3932A66 86025D9F E838AE5C 6D4DF6B0 49631C78 240DA905\n\
+          \  604EDCDE FF4FED2B 77FC460E CD636FDB DD44681E 3A5673AB 9093D3B1 6C9E3D8B\n\
+          \  D98987BF E40CBD9E 1AECA0C2 2189BB5C 8FA85686 CD98B646 5575B146 8DFC66A8\n\
+          \  467A3DF4 4D565700 6ADF0F0D CF835015 3C04FF7C 21E878AC 11BA9CD2 55A9232C\n\
+          \  7CA7B7E6 C1AF74F6 152E99B7 B1FCF9BB E973DE7F 5BDDEB86 C71E3B49 1765308B\n\
+          \  5FB0DA06 B92AFE7F 494E8A9E 07B85737 F3A58BE1 1A48A229 C37C1E69 39F08678\n\
+          \  80DDCD16 D6BACECA EEBC7CF9 8428787B 35202CDC 60E4616A B623CDBD 230E3AFB\n\
+          \  418616A9 4093E049 4D10AB75 27E86F73 932E35B5 8862FDAE 0275156F 719BB2F0\n\
+          \  D697DF7F 28\n  \tquit\ncrypto pki certificate chain TP-self-signed-2180772367\n\
+          \ certificate self-signed 01\n  30820330 30820218 A0030201 02020101 300D0609\
+          \ 2A864886 F70D0101 0D050030\n  31312F30 2D060355 04030C26 494F532D 53656C66\
+          \ 2D536967 6E65642D 43657274\n  69666963 6174652D 32313830 37373233 3637301E\
+          \ 170D3236 31323130 31353438\n  32385A17 0D333631 32303931 35343832 385A3031\
+          \ 312F302D 06035504 030C2649\n  4F532D53 656C662D 5369676E 65642D43 65727469\
+          \ 66696361 74652D32 31383037\n  37323336 37308201 22300D06 092A8648 86F70D01\
+          \ 01010500 0382010F 00308201\n  0A028201 01008C44 4CB63098 736C9C4A E3880AA0\
+          \ A1E301B3 5F0E6578 15618AE1\n  F83BA72A CDD3902E 685E9FED AE6667C7 90D28FB9\
+          \ 1FEC6212 82BA7342 26A142C7\n  60817C98 FC967074 E84D3A48 4E83FADC C53801CE\
+          \ F9A133A6 C949A53E 8744C87A\n  18186AB5 7636DACD 42041C0C E2FD11FD 955A0D88\
+          \ DE6E90FA B719851B 6B855C41\n  06E1CA10 0A6D0694 1A0C484B 6A1B4D37 F25C5072\
+          \ 6E5E4DAD 717B9FD0 C4C438ED\n  167DC105 7F9BC8E0 E2F25C39 C98FFECB 73FD7711\
+          \ 90DF74E5 40CB139F D22B9D0D\n  5F3AB8A5 272FC9AF 6F01D29B C957E5A3 E379D73A\
+          \ D2E9C0AD 90580DA0 07F22EDD\n  90E2C0AF 38BD4EA2 837445E2 734F0B2C 8055B628\
+          \ D0849FC7 D95B73A9 6293BAA7\n  BB53C77A C2F90203 010001A3 53305130 1D060355\
+          \ 1D0E0416 041473E9 E54E8819\n  07D058D6 56A8A179 A40D5DDF F4F6301F 0603551D\
+          \ 23041830 16801473 E9E54E88\n  1907D058 D656A8A1 79A40D5D DFF4F630 0F060355\
+          \ 1D130101 FF040530 030101FF\n  300D0609 2A864886 F70D0101 0D050003 82010100\
+          \ 73E57FA0 4FC3D4D4 095CF41A\n  43E2E70E A2A661F3 127F422A 7D308482 32B30D0B\
+          \ E2F58060 F03A2087 E202199E\n  7E5EDFCB B736CD3D 17F9BF27 EB8B2350 669C6076\
+          \ D750ECEA 1A371EFA D8A60EAB\n  E5B24676 3EC55B6F D9150DF4 003BE345 3D0A6092\
+          \ E54E6E89 9C2B8940 6786FFEE\n  D714BBC6 7C4EA567 C52F18BA 7C826475 D757A8A4\
+          \ 74C01AB6 0270BC31 BDC97BF9\n  A2A64850 5CD7A77E FD876C86 9627C803 D747B234\
+          \ C79C371B 60AD80DB 0C9B22C4\n  63E45451 9E0D39A0 76FEFA8A 2CEF9A17 C7561E48\
+          \ 9270F618 097EF02A 6F2C008E\n  7CC0D0CF 1D993EFF B433982A 920031C5 23A64F4E\
+          \ 892E377D 3B3E6743 44DF6AB9\n  C2297E5F A94ACF18 BCE12786 3105FAE2 20E89A5D\n\
+          \  \tquit\n!\n!\nlicense udi pid C8000V sn 9FR3JP5NQDW\nmemory free low-watermark\
+          \ processor 166409\ndiagnostic bootup level minimal\n!\n!\n!\nusername admin\
+          \ privilege 15 secret 9 $9$ML7SX4EnReId3k$GIQBpu2lTvh5Mm4.jVdIC8wbexApOhgN7.UKyPAaPrE\n\
+          !\nredundancy\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\ninterface GigabitEthernet1\n\
+          \ description UPLINK-TO-R1\n ip address 172.16.0.2 255.255.255.252\n negotiation\
+          \ auto\n!\ninterface GigabitEthernet2\n description DOWNLINK-TO-DSWA1\n\
+          \ ip address 172.16.11.1 255.255.255.252\n negotiation auto\n!\ninterface\
+          \ GigabitEthernet3\n description DOWNLINK-TO-DSWA2\n ip address 172.16.21.1\
+          \ 255.255.255.252\n negotiation auto\n!\ninterface GigabitEthernet4\n description\
+          \ CORE-PEER-TO-CSW-B\n ip address 172.16.0.9 255.255.255.252\n negotiation\
+          \ auto\n!\nrouter ospf 1\n router-id 2.2.2.2\n network 172.16.0.8 0.0.0.3\
+          \ area 0\n network 172.16.0.0 0.0.255.255 area 0\n!\nip forward-protocol\
+          \ nd\n!\nno ip http server\nip http secure-server\nip ssh bulk-mode 131072\n\
+          !\n!\n!\ncontrol-plane\n!\n!\nline con 0\n exec-timeout 0 0\n logging synchronous\n\
+          \ stopbits 1\nline aux 0\nline vty 0 4\n exec-timeout 0 0\n logging synchronous\n\
+          \ login local\n length 0\n transport input ssh\n!\n!\n!\n!\n!\n!\n!\nend"
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n0
+    image_definition: null
+    label: CSW-A
+    node_definition: cat8000v
+    parameters: {}
+    ram: null
+    tags: []
+    x: 80
+    y: -160
+    interfaces:
+      - id: i0
+        label: Loopback0
+        type: loopback
+      - id: i1
+        label: GigabitEthernet1
+        slot: 0
+        type: physical
+      - id: i2
+        label: GigabitEthernet2
+        slot: 1
+        type: physical
+      - id: i3
+        label: GigabitEthernet3
+        slot: 2
+        type: physical
+      - id: i4
+        label: GigabitEthernet4
+        slot: 3
+        type: physical
+  - boot_disk_size: null
+    configuration:
+      - name: iosxe_config.txt
+        content: "Building configuration...\n\nCurrent configuration : 5903 bytes\n\
+          !\n! Last configuration change at 17:23:52 UTC Fri Dec 11 2026\n!\nversion\
+          \ 17.15\nservice timestamps debug datetime msec\nservice timestamps log\
+          \ datetime msec\nplatform qfp utilization monitor load 80\nplatform sslvpn\
+          \ use-pd\nplatform console serial\n!\nhostname CSW-B\n!\nboot-start-marker\n\
+          boot-end-marker\n!\n!\nlogging buffered 16384 informational\nno logging\
+          \ console\nno aaa new-model\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\nno ip domain\
+          \ lookup\nip domain name lab.local\n!\n!\n!\nlogin on-success log\n!\n!\n\
+          subscriber templating\n!\n!\n!\ncrypto pki trustpoint SLA-TrustPoint\n enrollment\
+          \ pkcs12\n revocation-check crl\n hash sha512\n!\ncrypto pki trustpoint\
+          \ TP-self-signed-1068982544\n enrollment selfsigned\n subject-name cn=IOS-Self-Signed-Certificate-1068982544\n\
+          \ revocation-check none\n rsakeypair TP-self-signed-1068982544\n hash sha512\n\
+          !\n!\ncrypto pki certificate chain SLA-TrustPoint\n certificate ca 01\n\
+          \  30820321 30820209 A0030201 02020101 300D0609 2A864886 F70D0101 0B050030\n\
+          \  32310E30 0C060355 040A1305 43697363 6F312030 1E060355 04031317 43697363\n\
+          \  6F204C69 63656E73 696E6720 526F6F74 20434130 1E170D31 33303533 30313934\n\
+          \  3834375A 170D3338 30353330 31393438 34375A30 32310E30 0C060355 040A1305\n\
+          \  43697363 6F312030 1E060355 04031317 43697363 6F204C69 63656E73 696E6720\n\
+          \  526F6F74 20434130 82012230 0D06092A 864886F7 0D010101 05000382 010F0030\n\
+          \  82010A02 82010100 A6BCBD96 131E05F7 145EA72C 2CD686E6 17222EA1 F1EFF64D\n\
+          \  CBB4C798 212AA147 C655D8D7 9471380D 8711441E 1AAF071A 9CAE6388 8A38E520\n\
+          \  1C394D78 462EF239 C659F715 B98C0A59 5BBB5CBD 0CFEBEA3 700A8BF7 D8F256EE\n\
+          \  4AA4E80D DB6FD1C9 60B1FD18 FFC69C96 6FA68957 A2617DE7 104FDC5F EA2956AC\n\
+          \  7390A3EB 2B5436AD C847A2C5 DAB553EB 69A9A535 58E9F3E3 C0BD23CF 58BD7188\n\
+          \  68E69491 20F320E7 948E71D7 AE3BCC84 F10684C7 4BC8E00F 539BA42B 42C68BB7\n\
+          \  C7479096 B4CB2D62 EA2F505D C7B062A4 6811D95B E8250FC4 5D5D5FB8 8F27D191\n\
+          \  C55F0D76 61F9A4CD 3D992327 A8BB03BD 4E6D7069 7CBADF8B DF5F4368 95135E44\n\
+          \  DFC7C6CF 04DD7FD1 02030100 01A34230 40300E06 03551D0F 0101FF04 04030201\n\
+          \  06300F06 03551D13 0101FF04 05300301 01FF301D 0603551D 0E041604 1449DC85\n\
+          \  4B3D31E5 1B3E6A17 606AF333 3D3B4C73 E8300D06 092A8648 86F70D01 010B0500\n\
+          \  03820101 00507F24 D3932A66 86025D9F E838AE5C 6D4DF6B0 49631C78 240DA905\n\
+          \  604EDCDE FF4FED2B 77FC460E CD636FDB DD44681E 3A5673AB 9093D3B1 6C9E3D8B\n\
+          \  D98987BF E40CBD9E 1AECA0C2 2189BB5C 8FA85686 CD98B646 5575B146 8DFC66A8\n\
+          \  467A3DF4 4D565700 6ADF0F0D CF835015 3C04FF7C 21E878AC 11BA9CD2 55A9232C\n\
+          \  7CA7B7E6 C1AF74F6 152E99B7 B1FCF9BB E973DE7F 5BDDEB86 C71E3B49 1765308B\n\
+          \  5FB0DA06 B92AFE7F 494E8A9E 07B85737 F3A58BE1 1A48A229 C37C1E69 39F08678\n\
+          \  80DDCD16 D6BACECA EEBC7CF9 8428787B 35202CDC 60E4616A B623CDBD 230E3AFB\n\
+          \  418616A9 4093E049 4D10AB75 27E86F73 932E35B5 8862FDAE 0275156F 719BB2F0\n\
+          \  D697DF7F 28\n  \tquit\ncrypto pki certificate chain TP-self-signed-1068982544\n\
+          \ certificate self-signed 01\n  30820330 30820218 A0030201 02020101 300D0609\
+          \ 2A864886 F70D0101 0D050030\n  31312F30 2D060355 04030C26 494F532D 53656C66\
+          \ 2D536967 6E65642D 43657274\n  69666963 6174652D 31303638 39383235 3434301E\
+          \ 170D3236 31323130 31353438\n  33355A17 0D333631 32303931 35343833 355A3031\
+          \ 312F302D 06035504 030C2649\n  4F532D53 656C662D 5369676E 65642D43 65727469\
+          \ 66696361 74652D31 30363839\n  38323534 34308201 22300D06 092A8648 86F70D01\
+          \ 01010500 0382010F 00308201\n  0A028201 0100BF5D 918C0EBF A144420A C717E909\
+          \ C4516E83 9F19B8FA 386E8E19\n  0EC3E713 45B2E2F2 609DA129 EFE4467F AFD6FAAB\
+          \ 47850348 51A763DA 162EFC11\n  BB0F9670 CDC837D3 9C075358 17A2A2E7 CC6C9E53\
+          \ D5C25642 52DE0D90 9D8EEA53\n  DE0BC7CB 14CF6F8C 5C29E3E0 ECA0E6E5 4F364A7B\
+          \ D849F36B CDB95969 F249981A\n  DC8F4EB0 25BA07C7 0894CC8A CCE25D35 07240AC2\
+          \ 3E7AC25B 4DAA15ED EEE56775\n  C7500652 E5B3F54D 6EB758B9 9E5DACEA 6C9AC5DB\
+          \ 966D5C5D C87D5DA2 C68C6DC6\n  0D7D6DE0 C79631FE 9E2BAC60 D535FDAA 841206E2\
+          \ 19AA2AF0 970E5620 FBA2E2C7\n  54CA355D 1A6332F2 B00D45E5 48A27DB3 C41A1E05\
+          \ F4C231EF BC0922D9 B013679D\n  B8925063 02D30203 010001A3 53305130 1D060355\
+          \ 1D0E0416 041425A0 3745F437\n  CA79C003 3C16377C 81BDB9A9 4A9E301F 0603551D\
+          \ 23041830 16801425 A03745F4\n  37CA79C0 033C1637 7C81BDB9 A94A9E30 0F060355\
+          \ 1D130101 FF040530 030101FF\n  300D0609 2A864886 F70D0101 0D050003 82010100\
+          \ 22F224B7 708331C2 F96220CE\n  77DDA3EC 3252D872 7779068B 96D7EECD 0EFDFEFD\
+          \ C5FD02B7 0BECA0C8 4FFF17A6\n  E015F3CB C9B6BFC3 EFD07166 955198D4 89F445B0\
+          \ EE3CF3C2 82035B76 E271CFDE\n  B9D046FA 491AEF80 2F30E302 D8D941F1 82D9F48C\
+          \ F7ECB8BC 87DFEE01 E0606923\n  EF515C3D AACA9655 5C8933D7 120FA913 6268628D\
+          \ 07990C2E C732C7F2 8F9ECAEF\n  E3E235A8 1FD94C0D 54E92F83 C8DEF140 2D76B45C\
+          \ 4D16A0AD B2BC02A9 0744AA32\n  934D7892 6072A819 DE2BD72A 94C0EF22 D23A6290\
+          \ CEE6C814 919E6034 2CE5BF67\n  286D99BF CD088431 B7D87F50 AAB130B5 2104E1C3\
+          \ E4536FBE 8C9BC692 B4B1ACD1\n  B81B9C25 04463D46 85CB5E48 4FCAF5C6 5AE225BB\n\
+          \  \tquit\n!\n!\nlicense udi pid C8000V sn 9SWJA4CP5J3\nmemory free low-watermark\
+          \ processor 166409\ndiagnostic bootup level minimal\n!\n!\n!\nusername admin\
+          \ privilege 15 secret 9 $9$5yja5Q5F2HbB2k$lhWiFcMHSmYWqhL26yppYZhiA00GnrEVh4rOQvY3kQA\n\
+          !\nredundancy\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\ninterface GigabitEthernet1\n\
+          \ description UPLINK-TO-R1\n ip address 172.16.0.6 255.255.255.252\n negotiation\
+          \ auto\n!\ninterface GigabitEthernet2\n description DOWNLINK-TO-DSWB1\n\
+          \ ip address 172.16.31.1 255.255.255.252\n negotiation auto\n!\ninterface\
+          \ GigabitEthernet3\n description DOWNLINK-TO-DSWB2\n ip address 172.16.41.1\
+          \ 255.255.255.252\n negotiation auto\n!\ninterface GigabitEthernet4\n description\
+          \ CORE-PEER-TO-CSW-A\n ip address 172.16.0.10 255.255.255.252\n negotiation\
+          \ auto\n!\nrouter ospf 1\n router-id 3.3.3.3\n network 172.16.0.8 0.0.0.3\
+          \ area 0\n network 172.16.0.0 0.0.255.255 area 0\n!\nip forward-protocol\
+          \ nd\n!\nno ip http server\nip http secure-server\nip ssh bulk-mode 131072\n\
+          !\n!\n!\ncontrol-plane\n!\n!\nline con 0\n exec-timeout 0 0\n logging synchronous\n\
+          \ stopbits 1\nline aux 0\nline vty 0 4\n exec-timeout 0 0\n logging synchronous\n\
+          \ login local\n length 0\n transport input ssh\n!\n!\n!\n!\n!\n!\n!\nend"
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n1
+    image_definition: null
+    label: CSW-B
+    node_definition: cat8000v
+    parameters: {}
+    ram: null
+    tags: []
+    x: 560
+    y: -160
+    interfaces:
+      - id: i0
+        label: Loopback0
+        type: loopback
+      - id: i1
+        label: GigabitEthernet1
+        slot: 0
+        type: physical
+      - id: i2
+        label: GigabitEthernet2
+        slot: 1
+        type: physical
+      - id: i3
+        label: GigabitEthernet3
+        slot: 2
+        type: physical
+      - id: i4
+        label: GigabitEthernet4
+        slot: 3
+        type: physical
+  - boot_disk_size: null
+    configuration: []
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n2
+    image_definition: null
+    label: server
+    node_definition: server
+    parameters: {}
+    ram: null
+    tags: []
+    x: 680
+    y: 200
+    interfaces:
+      - id: i0
+        label: eth0
+        slot: 0
+        type: physical
+  - boot_disk_size: null
+    configuration:
+      - name: default
+        content: System Bridge
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n3
+    image_definition: null
+    label: INTERNET
+    node_definition: external_connector
+    parameters: {}
+    ram: null
+    tags: []
+    x: 720
+    y: -360
+    interfaces:
+      - id: i0
+        label: port
+        slot: 0
+        type: physical
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          Building configuration...
+
+          Current configuration : 3924 bytes
+          !
+          ! Last configuration change at 17:23:31 UTC Fri Dec 11 2026
+          !
+          version 15.2
+          service timestamps debug datetime msec
+          service timestamps log datetime msec
+          no service password-encryption
+          service compress-config
+          !
+          hostname DSWB1
+          !
+          boot-start-marker
+          boot-end-marker
+          !
+          !
+          logging buffered 16384 informational
+          no logging console
+          !
+          username admin privilege 15 secret 5 $1$ZmN3$iWIHnd9srPD7aJacdRzwp0
+          no aaa new-model
+          !
+          !
+          !
+          !
+          !
+          !
+          ip dhcp excluded-address 172.16.30.1
+          !
+          ip dhcp pool DEPT_ENG_POOL
+           network 172.16.30.0 255.255.255.0
+           default-router 172.16.30.1
+           dns-server 8.8.8.8
+          !
+          !
+          no ip domain-lookup
+          ip domain-name lab.local
+          ip cef
+          no ipv6 cef
+          !
+          !
+          !
+          spanning-tree mode pvst
+          spanning-tree extend system-id
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          interface GigabitEthernet0/0
+           description UPLINK-TO-CSW-B
+           no switchport
+           ip address 172.16.31.2 255.255.255.252
+           negotiation auto
+          !
+          interface GigabitEthernet0/1
+           description DEPT_ENG_Host_desktop-2
+           switchport access vlan 30
+           switchport mode access
+           negotiation auto
+           spanning-tree portfast edge
+          !
+          interface GigabitEthernet0/2
+           negotiation auto
+          !
+          interface GigabitEthernet0/3
+           negotiation auto
+          !
+          interface Vlan30
+           description DEPT_ENG_Gateway
+           ip address 172.16.30.1 255.255.255.0
+           ip access-group DEPT_ENG_IN in
+          !
+          router ospf 1
+           router-id 172.16.30.1
+           network 172.16.30.0 0.0.0.255 area 0
+          !
+          ip default-gateway 172.16.31.1
+          ip forward-protocol nd
+          !
+          ip http server
+          ip http secure-server
+          !
+          ip route 0.0.0.0 0.0.0.0 172.16.31.1
+          ip ssh version 2
+          ip ssh server algorithm encryption aes128-ctr aes192-ctr aes256-ctr
+          ip ssh client algorithm encryption aes128-ctr aes192-ctr aes256-ctr
+          !
+          ip access-list extended DEPT_ENG_IN
+           remark Allow ICMP for troubleshooting
+           permit icmp any any
+           remark Allow access to shared Servers (VLAN 40)
+           permit ip 172.16.30.0 0.0.0.255 172.16.40.0 0.0.0.255
+           remark Block direct traffic to other internal departments
+           deny   ip 172.16.30.0 0.0.0.255 172.16.0.0 0.0.255.255
+           remark Permit external/internet traffic
+           permit ip 172.16.30.0 0.0.0.255 any
+          !
+          !
+          !
+          !
+          !
+          control-plane
+          !
+          banner exec ^C
+          IOSv - Cisco Systems Confidential -
+
+          Supplemental End User License Restrictions
+
+          This IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.
+
+          By using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.
+          ^C
+          banner incoming ^C
+          IOSv - Cisco Systems Confidential -
+
+          Supplemental End User License Restrictions
+
+          This IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.
+
+          By using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.
+          ^C
+          banner login ^C
+          IOSv - Cisco Systems Confidential -
+
+          Supplemental End User License Restrictions
+
+          This IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.
+
+          By using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.
+          ^C
+          !
+          line con 0
+           exec-timeout 0 0
+           logging synchronous
+          line aux 0
+          line vty 0 4
+           exec-timeout 0 0
+           logging synchronous
+           login local
+           transport input ssh
+          !
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n4
+    image_definition: null
+    label: DSWB1
+    node_definition: iosvl2
+    parameters: {}
+    ram: null
+    tags: []
+    x: 440
+    y: 0
+    interfaces:
+      - id: i0
+        label: Loopback0
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        slot: 0
+        type: physical
+      - id: i2
+        label: GigabitEthernet0/1
+        slot: 1
+        type: physical
+      - id: i3
+        label: GigabitEthernet0/2
+        slot: 2
+        type: physical
+      - id: i4
+        label: GigabitEthernet0/3
+        slot: 3
+        type: physical
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          Building configuration...
+
+          Current configuration : 3944 bytes
+          !
+          ! Last configuration change at 17:23:33 UTC Fri Dec 11 2026
+          !
+          version 15.2
+          service timestamps debug datetime msec
+          service timestamps log datetime msec
+          no service password-encryption
+          service compress-config
+          !
+          hostname DSWA2
+          !
+          boot-start-marker
+          boot-end-marker
+          !
+          !
+          logging buffered 16384 informational
+          no logging console
+          !
+          username admin privilege 15 secret 5 $1$4fmY$VQNsLQcY6/jJPnkFffJUD/
+          no aaa new-model
+          !
+          !
+          !
+          !
+          !
+          !
+          ip dhcp excluded-address 172.16.20.1
+          !
+          ip dhcp pool DEPT_FINANCE_POOL
+           network 172.16.20.0 255.255.255.0
+           default-router 172.16.20.1
+           dns-server 8.8.8.8
+          !
+          !
+          no ip domain-lookup
+          ip domain-name lab.local
+          ip cef
+          no ipv6 cef
+          !
+          !
+          !
+          spanning-tree mode pvst
+          spanning-tree extend system-id
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          interface GigabitEthernet0/0
+           description UPLINK-TO-CSW-A
+           no switchport
+           ip address 172.16.21.2 255.255.255.252
+           negotiation auto
+          !
+          interface GigabitEthernet0/1
+           description DEPT_FINANCE_Host_desktop-1
+           switchport access vlan 20
+           switchport mode access
+           negotiation auto
+           spanning-tree portfast edge
+          !
+          interface GigabitEthernet0/2
+           negotiation auto
+          !
+          interface GigabitEthernet0/3
+           negotiation auto
+          !
+          interface Vlan20
+           description DEPT_FINANCE_Gateway
+           ip address 172.16.20.1 255.255.255.0
+           ip access-group DEPT_FINANCE_IN in
+          !
+          router ospf 1
+           router-id 172.16.20.1
+           network 172.16.20.0 0.0.0.255 area 0
+          !
+          ip default-gateway 172.16.21.1
+          ip forward-protocol nd
+          !
+          ip http server
+          ip http secure-server
+          !
+          ip route 0.0.0.0 0.0.0.0 172.16.21.1
+          ip ssh version 2
+          ip ssh server algorithm encryption aes128-ctr aes192-ctr aes256-ctr
+          ip ssh client algorithm encryption aes128-ctr aes192-ctr aes256-ctr
+          !
+          ip access-list extended DEPT_FINANCE_IN
+           remark Allow ICMP for troubleshooting
+           permit icmp any any
+           remark Allow access to shared Servers (VLAN 40)
+           permit ip 172.16.20.0 0.0.0.255 172.16.40.0 0.0.0.255
+           remark Block direct traffic to other internal departments
+           deny   ip 172.16.20.0 0.0.0.255 172.16.0.0 0.0.255.255
+           remark Permit external/internet traffic
+           permit ip 172.16.20.0 0.0.0.255 any
+          !
+          !
+          !
+          !
+          !
+          control-plane
+          !
+          banner exec ^C
+          IOSv - Cisco Systems Confidential -
+
+          Supplemental End User License Restrictions
+
+          This IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.
+
+          By using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.
+          ^C
+          banner incoming ^C
+          IOSv - Cisco Systems Confidential -
+
+          Supplemental End User License Restrictions
+
+          This IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.
+
+          By using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.
+          ^C
+          banner login ^C
+          IOSv - Cisco Systems Confidential -
+
+          Supplemental End User License Restrictions
+
+          This IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.
+
+          By using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.
+          ^C
+          !
+          line con 0
+           exec-timeout 0 0
+           logging synchronous
+          line aux 0
+          line vty 0 4
+           exec-timeout 0 0
+           logging synchronous
+           login local
+           transport input ssh
+          !
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n5
+    image_definition: null
+    label: DSWA2
+    node_definition: iosvl2
+    parameters: {}
+    ram: null
+    tags: []
+    x: 200
+    y: 0
+    interfaces:
+      - id: i0
+        label: Loopback0
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        slot: 0
+        type: physical
+      - id: i2
+        label: GigabitEthernet0/1
+        slot: 1
+        type: physical
+      - id: i3
+        label: GigabitEthernet0/2
+        slot: 2
+        type: physical
+      - id: i4
+        label: GigabitEthernet0/3
+        slot: 3
+        type: physical
+  - boot_disk_size: null
+    configuration: []
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n6
+    image_definition: null
+    label: desktop-0
+    node_definition: desktop
+    parameters: {}
+    ram: null
+    tags: []
+    x: -40
+    y: 200
+    interfaces:
+      - id: i0
+        label: eth0
+        slot: 0
+        type: physical
+  - boot_disk_size: null
+    configuration: []
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n7
+    image_definition: null
+    label: desktop-1
+    node_definition: desktop
+    parameters: {}
+    ram: null
+    tags: []
+    x: 200
+    y: 200
+    interfaces:
+      - id: i0
+        label: eth0
+        slot: 0
+        type: physical
+  - boot_disk_size: null
+    configuration: []
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n8
+    image_definition: null
+    label: desktop-2
+    node_definition: desktop
+    parameters: {}
+    ram: null
+    tags: []
+    x: 440
+    y: 200
+    interfaces:
+      - id: i0
+        label: eth0
+        slot: 0
+        type: physical
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          Building configuration...
+
+
+          Current configuration : 4072 bytes
+          !
+          ! Last configuration change at 17:22:56 UTC Fri Dec 11 2026
+          !
+          version 15.9
+          service timestamps debug datetime msec
+          service timestamps log datetime msec
+          no service password-encryption
+          !
+          hostname R1
+          !
+          boot-start-marker
+          boot-end-marker
+          !
+          !
+          logging buffered 16384 informational
+          no logging console
+          !
+          no aaa new-model
+          !
+          !
+          !
+          mmi polling-interval 60
+          no mmi auto-configure
+          no mmi pvc
+          mmi snmp-timeout 180
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          no ip domain lookup
+          ip domain name lab.local
+          ip cef
+          no ipv6 cef
+          !
+          multilink bundle-name authenticated
+          !
+          !
+          !
+          !
+          username admin privilege 15 secret 9 $9$fCajp/1DuiaObv$6Gf0xMnXfZIW6IKZhzEcTBHuTHTBW/EwXM4HY3UwIlQ
+          !
+          redundancy
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          interface GigabitEthernet0/0
+           description LINK-TO-CSW-A
+           ip address 172.16.0.1 255.255.255.252
+           ip nat inside
+           ip virtual-reassembly in
+           duplex auto
+           speed auto
+           media-type rj45
+          !
+          interface GigabitEthernet0/1
+           description LINK-TO-CSW-B
+           ip address 172.16.0.5 255.255.255.252
+           ip nat inside
+           ip virtual-reassembly in
+           duplex auto
+           speed auto
+           media-type rj45
+          !
+          interface GigabitEthernet0/2
+           description WAN-DEVNET-SANDBOX
+           ip address 10.10.20.171 255.255.255.0
+           ip nat outside
+           ip virtual-reassembly in
+           duplex auto
+           speed auto
+           media-type rj45
+          !
+          interface GigabitEthernet0/3
+           no ip address
+           shutdown
+           duplex auto
+           speed auto
+           media-type rj45
+          !
+          router ospf 1
+           router-id 1.1.1.1
+           network 172.16.0.0 0.0.0.255 area 0
+           default-information originate
+          !
+          ip forward-protocol nd
+          !
+          !
+          no ip http server
+          no ip http secure-server
+          ip nat inside source static tcp 172.16.0.2 22 10.10.20.171 2201 extendable
+          ip nat inside source static tcp 172.16.0.6 22 10.10.20.171 2202 extendable
+          ip nat inside source static tcp 172.16.11.2 22 10.10.20.171 2203 extendable
+          ip nat inside source static tcp 172.16.21.2 22 10.10.20.171 2204 extendable
+          ip nat inside source static tcp 172.16.31.2 22 10.10.20.171 2205 extendable
+          ip nat inside source static tcp 172.16.41.2 22 10.10.20.171 2206 extendable
+          ip route 0.0.0.0 0.0.0.0 10.10.20.254
+          ip ssh version 2
+          !
+          ipv6 ioam timestamp
+          !
+          !
+          !
+          control-plane
+          !
+          banner exec ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          banner incoming ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          banner login ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          !
+          line con 0
+           exec-timeout 0 0
+           logging synchronous
+          line aux 0
+          line vty 0 4
+           exec-timeout 0 0
+           logging synchronous
+           login local
+           transport input ssh
+          !
+          no scheduler allocate
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n9
+    image_definition: null
+    label: R1
+    node_definition: iosv
+    parameters: {}
+    ram: null
+    tags: []
+    x: 320
+    y: -360
+    interfaces:
+      - id: i0
+        label: Loopback0
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        slot: 0
+        type: physical
+      - id: i2
+        label: GigabitEthernet0/1
+        slot: 1
+        type: physical
+      - id: i3
+        label: GigabitEthernet0/2
+        slot: 2
+        type: physical
+      - id: i4
+        label: GigabitEthernet0/3
+        slot: 3
+        type: physical
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          Building configuration...
+
+          Current configuration : 3919 bytes
+          !
+          ! Last configuration change at 17:23:28 UTC Fri Dec 11 2026
+          !
+          version 15.2
+          service timestamps debug datetime msec
+          service timestamps log datetime msec
+          no service password-encryption
+          service compress-config
+          !
+          hostname DSWA1
+          !
+          boot-start-marker
+          boot-end-marker
+          !
+          !
+          logging buffered 16384 informational
+          no logging console
+          !
+          username admin privilege 15 secret 5 $1$IOhs$3pYR2DeLtQmx5VAD3kJMx1
+          no aaa new-model
+          !
+          !
+          !
+          !
+          !
+          !
+          ip dhcp excluded-address 172.16.10.1
+          !
+          ip dhcp pool DEPT_HR_POOL
+           network 172.16.10.0 255.255.255.0
+           default-router 172.16.10.1
+           dns-server 8.8.8.8
+          !
+          !
+          no ip domain-lookup
+          ip domain-name lab.local
+          ip cef
+          no ipv6 cef
+          !
+          !
+          !
+          spanning-tree mode pvst
+          spanning-tree extend system-id
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          interface GigabitEthernet0/0
+           description UPLINK-TO-CSW-A
+           no switchport
+           ip address 172.16.11.2 255.255.255.252
+           negotiation auto
+          !
+          interface GigabitEthernet0/1
+           description DEPT_HR_Host_desktop-0
+           switchport access vlan 10
+           switchport mode access
+           negotiation auto
+           spanning-tree portfast edge
+          !
+          interface GigabitEthernet0/2
+           negotiation auto
+          !
+          interface GigabitEthernet0/3
+           negotiation auto
+          !
+          interface Vlan10
+           description DEPT_HR_Gateway
+           ip address 172.16.10.1 255.255.255.0
+           ip access-group DEPT_HR_IN in
+          !
+          router ospf 1
+           router-id 172.16.10.1
+           network 172.16.10.0 0.0.0.255 area 0
+          !
+          ip default-gateway 172.16.11.1
+          ip forward-protocol nd
+          !
+          ip http server
+          ip http secure-server
+          !
+          ip route 0.0.0.0 0.0.0.0 172.16.11.1
+          ip ssh version 2
+          ip ssh server algorithm encryption aes128-ctr aes192-ctr aes256-ctr
+          ip ssh client algorithm encryption aes128-ctr aes192-ctr aes256-ctr
+          !
+          ip access-list extended DEPT_HR_IN
+           remark Allow ICMP for troubleshooting
+           permit icmp any any
+           remark Allow access to shared Servers (VLAN 40)
+           permit ip 172.16.10.0 0.0.0.255 172.16.40.0 0.0.0.255
+           remark Block direct traffic to other internal departments
+           deny   ip 172.16.10.0 0.0.0.255 172.16.0.0 0.0.255.255
+           remark Permit external/internet traffic
+           permit ip 172.16.10.0 0.0.0.255 any
+          !
+          !
+          !
+          !
+          !
+          control-plane
+          !
+          banner exec ^C
+          IOSv - Cisco Systems Confidential -
+
+          Supplemental End User License Restrictions
+
+          This IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.
+
+          By using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.
+          ^C
+          banner incoming ^C
+          IOSv - Cisco Systems Confidential -
+
+          Supplemental End User License Restrictions
+
+          This IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.
+
+          By using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.
+          ^C
+          banner login ^C
+          IOSv - Cisco Systems Confidential -
+
+          Supplemental End User License Restrictions
+
+          This IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.
+
+          By using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.
+          ^C
+          !
+          line con 0
+           exec-timeout 0 0
+           logging synchronous
+          line aux 0
+          line vty 0 4
+           exec-timeout 0 0
+           logging synchronous
+           login local
+           transport input ssh
+          !
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n10
+    image_definition: null
+    label: DSWA1
+    node_definition: iosvl2
+    parameters: {}
+    ram: null
+    tags: []
+    x: -40
+    y: 0
+    interfaces:
+      - id: i0
+        label: Loopback0
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        slot: 0
+        type: physical
+      - id: i2
+        label: GigabitEthernet0/1
+        slot: 1
+        type: physical
+      - id: i3
+        label: GigabitEthernet0/2
+        slot: 2
+        type: physical
+      - id: i4
+        label: GigabitEthernet0/3
+        slot: 3
+        type: physical
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          Building configuration...
+
+          Current configuration : 3495 bytes
+          !
+          ! Last configuration change at 17:23:35 UTC Fri Dec 11 2026
+          !
+          version 15.2
+          service timestamps debug datetime msec
+          service timestamps log datetime msec
+          no service password-encryption
+          service compress-config
+          !
+          hostname DSWB2
+          !
+          boot-start-marker
+          boot-end-marker
+          !
+          !
+          logging buffered 16384 informational
+          no logging console
+          !
+          username admin privilege 15 secret 5 $1$Rjag$5L/CCZGpDXX3ueq4mnZ.W0
+          no aaa new-model
+          !
+          !
+          !
+          !
+          !
+          !
+          ip dhcp excluded-address 172.16.40.1
+          !
+          ip dhcp pool DEPT_IT_POOL
+           network 172.16.40.0 255.255.255.0
+           default-router 172.16.40.1
+           dns-server 8.8.8.8
+          !
+          !
+          no ip domain-lookup
+          ip domain-name lab.local
+          ip cef
+          no ipv6 cef
+          !
+          !
+          !
+          spanning-tree mode pvst
+          spanning-tree extend system-id
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          interface GigabitEthernet0/0
+           description UPLINK-TO-CSW-B
+           no switchport
+           ip address 172.16.41.2 255.255.255.252
+           negotiation auto
+          !
+          interface GigabitEthernet0/1
+           description DEPT_IT_Host_server-0
+           switchport access vlan 40
+           switchport mode access
+           negotiation auto
+           spanning-tree portfast edge
+          !
+          interface GigabitEthernet0/2
+           negotiation auto
+          !
+          interface GigabitEthernet0/3
+           negotiation auto
+          !
+          interface Vlan40
+           description DEPT_IT_Gateway
+           ip address 172.16.40.1 255.255.255.0
+          !
+          router ospf 1
+           router-id 172.16.40.1
+           network 172.16.40.0 0.0.0.255 area 0
+          !
+          ip default-gateway 172.16.41.1
+          ip forward-protocol nd
+          !
+          ip http server
+          ip http secure-server
+          !
+          ip route 0.0.0.0 0.0.0.0 172.16.41.1
+          ip ssh version 2
+          ip ssh server algorithm encryption aes128-ctr aes192-ctr aes256-ctr
+          ip ssh client algorithm encryption aes128-ctr aes192-ctr aes256-ctr
+          !
+          !
+          !
+          !
+          !
+          !
+          control-plane
+          !
+          banner exec ^C
+          IOSv - Cisco Systems Confidential -
+
+          Supplemental End User License Restrictions
+
+          This IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.
+
+          By using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.
+          ^C
+          banner incoming ^C
+          IOSv - Cisco Systems Confidential -
+
+          Supplemental End User License Restrictions
+
+          This IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.
+
+          By using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.
+          ^C
+          banner login ^C
+          IOSv - Cisco Systems Confidential -
+
+          Supplemental End User License Restrictions
+
+          This IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.
+
+          By using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.
+          ^C
+          !
+          line con 0
+           exec-timeout 0 0
+           logging synchronous
+          line aux 0
+          line vty 0 4
+           exec-timeout 0 0
+           logging synchronous
+           login local
+           transport input ssh
+          !
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n11
+    image_definition: null
+    label: DSWB2
+    node_definition: iosvl2
+    parameters: {}
+    ram: null
+    tags: []
+    x: 680
+    y: 0
+    interfaces:
+      - id: i0
+        label: Loopback0
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        slot: 0
+        type: physical
+      - id: i2
+        label: GigabitEthernet0/1
+        slot: 1
+        type: physical
+      - id: i3
+        label: GigabitEthernet0/2
+        slot: 2
+        type: physical
+      - id: i4
+        label: GigabitEthernet0/3
+        slot: 3
+        type: physical
+links:
+  - id: l0
+    n1: n0
+    n2: n9
+    i1: i1
+    i2: i1
+    conditioning: {}
+    label: cat8000v-0-GigabitEthernet1<->iosv-0-GigabitEthernet0/0
+  - id: l1
+    n1: n1
+    n2: n9
+    i1: i1
+    i2: i2
+    conditioning: {}
+    label: cat8000v-1-GigabitEthernet1<->iosv-0-GigabitEthernet0/1
+  - id: l2
+    n1: n10
+    n2: n0
+    i1: i1
+    i2: i2
+    conditioning: {}
+    label: iosvl2-2-GigabitEthernet0/0<->cat8000v-0-GigabitEthernet2
+  - id: l3
+    n1: n5
+    n2: n0
+    i1: i1
+    i2: i3
+    conditioning: {}
+    label: iosvl2-1-GigabitEthernet0/0<->cat8000v-0-GigabitEthernet3
+  - id: l4
+    n1: n4
+    n2: n1
+    i1: i1
+    i2: i2
+    conditioning: {}
+    label: iosvl2-0-GigabitEthernet0/0<->cat8000v-1-GigabitEthernet2
+  - id: l5
+    n1: n11
+    n2: n1
+    i1: i1
+    i2: i3
+    conditioning: {}
+    label: iosvl2-3-GigabitEthernet0/0<->cat8000v-1-GigabitEthernet3
+  - id: l6
+    n1: n9
+    n2: n3
+    i1: i3
+    i2: i0
+    conditioning: {}
+    label: iosv-0-GigabitEthernet0/2<->ext-conn-0-port
+  - id: l7
+    n1: n10
+    n2: n6
+    i1: i2
+    i2: i0
+    conditioning: {}
+    label: iosvl2-2-GigabitEthernet0/1<->desktop-0-eth0
+  - id: l8
+    n1: n5
+    n2: n7
+    i1: i3
+    i2: i0
+    conditioning: {}
+    label: iosvl2-1-GigabitEthernet0/2<->desktop-1-eth0
+  - id: l9
+    n1: n4
+    n2: n8
+    i1: i2
+    i2: i0
+    conditioning: {}
+    label: iosvl2-0-GigabitEthernet0/1<->desktop-2-eth0
+  - id: l10
+    n1: n11
+    n2: n2
+    i1: i2
+    i2: i0
+    conditioning: {}
+    label: iosvl2-3-GigabitEthernet0/1<->server-0-eth0
+  - id: l11
+    n1: n0
+    n2: n1
+    i1: i4
+    i2: i4
+    conditioning: {}
+    label: CSW-A-GigabitEthernet4<->CSW-B-GigabitEthernet4
+lab:
+  description: ''
+  notes: ''
+  title: day 21
+  version: 0.2.2

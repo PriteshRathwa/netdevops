@@ -1,0 +1,31 @@
+---
+- name: Stage 1 - Critical Configuration Backup
+  hosts: cisco
+  gather_facts: false
+  any_errors_fatal: true
+
+  vars:
+    backup_date: "{{ lookup('pipe', 'date +%Y-%m-%d') }}"
+    backup_time: "{{ lookup('pipe', 'date +%H%M') }}"
+    backup_dir: "{{ playbook_dir }}/../backups/{{ backup_date }}"
+
+  tasks:
+    - name: Ensure timestamped backup directory exists
+      ansible.builtin.file:
+        path: "{{ backup_dir }}"
+        state: directory
+        mode: "0755"
+      delegate_to: localhost
+      run_once: true
+
+    - name: Retrieve and save timestamped running configuration
+      cisco.ios.ios_config:
+        backup: true
+        backup_options:
+          filename: "{{ inventory_hostname }}_{{ backup_date }}_{{ backup_time }}.cfg"
+          dir_path: "{{ backup_dir }}"
+      register: backup_result
+
+    - name: Record backup status per device
+      ansible.builtin.set_fact:
+        backup_status: "{{ 'SUCCESS' if not backup_result.failed else 'FAILED' }}"

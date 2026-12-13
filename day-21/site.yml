@@ -1,0 +1,12 @@
+---
+- name: Stage 1 - Configuration Backup
+  ansible.builtin.import_playbook: playbooks/01_backup.yml
+
+- name: Stage 2 - Configuration Deployment
+  ansible.builtin.import_playbook: playbooks/02_deploy.yml
+
+- name: Stage 3 - Configuration Verification
+  ansible.builtin.import_playbook: playbooks/03_verify.yml
+
+- name: Stage 4 - Final Reporting
+  ansible.builtin.import_playbook: playbooks/04_report.yml

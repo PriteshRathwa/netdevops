@@ -1,0 +1,29 @@
+! Standardized Baseline Config for {{ inventory_hostname }}
+hostname {{ inventory_hostname }}
+{% if 'core_switches' in group_names %}
+ip domain name lab.local
+no ip domain lookup
+{% else %}
+ip domain-name lab.local
+no ip domain-lookup
+{% endif %}
+!
+service timestamps debug datetime msec
+service timestamps log datetime msec
+logging buffered 16384 informational
+!
+line con 0
+ logging synchronous
+ exec-timeout 15 0
+!
+line vty 0 4
+ logging synchronous
+ transport input ssh
+!
+{% if interfaces is defined %}
+{% for iface in interfaces %}
+interface {{ iface.name }}
+ description {{ iface.description }}
+!
+{% endfor %}
+{% endif %}

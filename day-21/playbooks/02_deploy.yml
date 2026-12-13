@@ -1,0 +1,53 @@
+---
+- name: Stage 2 - Configuration Deployment
+  hosts: cisco
+  gather_facts: false
+
+  tasks:
+    - name: Deploy Rendered Jinja2 Templates
+      block:
+        - name: Deploy baseline template to all 7 devices
+          cisco.ios.ios_config:
+            src: ../templates/base_ios.j2
+            save_when: modified
+          register: base_deploy
+
+        - name: Deploy department VLAN and interface template to distribution switches
+          cisco.ios.ios_config:
+            src: ../templates/switch_vlans.j2
+            save_when: modified
+          register: switch_deploy
+          when: "'dist_switches' in group_names"
+
+        - name: Ensure department VLAN and name are configured in vlan.dat
+          cisco.ios.ios_vlans:
+            config:
+              - vlan_id: "{{ department.vlan_id }}"
+                name: "{{ department.name }}"
+                state: active
+            state: merged
+          when: "'dist_switches' in group_names"
+
+
+        - name: Deploy core inter-switch link on CSW-A and CSW-B
+          cisco.ios.ios_config:
+            src: ../templates/core_links.j2
+            save_when: modified
+          when: "'core_switches' in group_names"
+
+        - name: Apply inter-VLAN security ACLs on user department switches
+          cisco.ios.ios_config:
+            src: ../templates/department_acls.j2
+            save_when: modified
+          when:
+            - "'dist_switches' in group_names"
+            - "department.vlan_id != 40"
+
+        - name: Record deployment status as SUCCESS
+          ansible.builtin.set_fact:
+            deploy_status: "SUCCESS"
+
+      rescue:
+        - name: Record deployment status as FAILED
+          ansible.builtin.set_fact:
+            deploy_status: "FAILED ({{ ansible_failed_result.msg | default('Config error') }})"

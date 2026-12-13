@@ -1,0 +1,8 @@
+! Core Inter-Switch Link & OSPF Transit for {{ inventory_hostname }}
+interface {{ core_peer.interface }}
+ description {{ core_peer.description }}
+ ip address {{ core_peer.ip }} {{ core_peer.mask }}
+ no shutdown
+!
+router ospf 1
+ network 172.16.0.0 0.0.255.255 area 0

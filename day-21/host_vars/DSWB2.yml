@@ -1,0 +1,14 @@
+---
+department:
+  vlan_id: 40
+  name: DEPT_IT
+  gateway: 172.16.40.1
+  network: 172.16.40.0
+uplink_network: 172.16.41.0
+access_interface: GigabitEthernet0/1
+connected_host: server-0
+
+
+interfaces:
+  - name: GigabitEthernet0/0
+    description: UPLINK-TO-CSW-B

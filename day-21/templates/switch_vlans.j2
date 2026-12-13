@@ -1,0 +1,26 @@
+! Department VLAN & DHCP Config for {{ inventory_hostname }} ({{ department.name }})
+vlan {{ department.vlan_id }}
+ name {{ department.name }}
+ exit
+!
+ip dhcp excluded-address {{ department.gateway }}
+ip dhcp pool {{ department.name }}_POOL
+ network {{ department.network }} 255.255.255.0
+ default-router {{ department.gateway }}
+ dns-server 8.8.8.8
+!
+interface Vlan{{ department.vlan_id }}
+ description {{ department.name }}_Gateway
+ ip address {{ department.gateway }} 255.255.255.0
+ no shutdown
+!
+interface {{ access_interface }}
+ description {{ department.name }}_Host_{{ connected_host }}
+ switchport mode access
+ switchport access vlan {{ department.vlan_id }}
+ spanning-tree portfast
+ no shutdown
+!
+router ospf 1
+ router-id {{ department.gateway }}
+ network 172.16.0.0 0.0.255.255 area 0

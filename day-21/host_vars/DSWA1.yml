@@ -1,0 +1,13 @@
+---
+department:
+  vlan_id: 10
+  name: DEPT_HR
+  gateway: 172.16.10.1
+  network: 172.16.10.0
+uplink_network: 172.16.11.0
+access_interface: GigabitEthernet0/1
+connected_host: desktop-0
+
+interfaces:
+  - name: GigabitEthernet0/0
+    description: UPLINK-TO-CSW-A

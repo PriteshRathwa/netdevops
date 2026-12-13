@@ -1,0 +1,22 @@
+---
+- name: Rollback Devices to Clean Baseline Backup
+  hosts: cisco
+  gather_facts: false
+
+  vars:
+    # Update this date/timestamp to match the backup files you want to restore
+    backup_folder: "2026-12-10"
+    backup_stamp: "2026-12-10_2340"
+
+  tasks:
+    - name: Restore configuration from backup file
+      cisco.ios.ios_config:
+        src: "{{ playbook_dir }}/../backups/{{ backup_folder }}/{{ inventory_hostname }}_{{ backup_stamp }}.cfg"
+        match: line
+        replace: block
+        save_when: modified
+
+
+#ansible-playbook playbooks/rollback.yml --ask-vault-pass
+#Or roll back just one switch:
+#ansible-playbook playbooks/rollback.yml --limit DSWA1 --ask-vault-pass

@@ -1,0 +1,39 @@
+---
+- name: Stage 4 - Generate Final Automation Report
+  hosts: cisco
+  gather_facts: false
+
+  vars:
+    report_date: "{{ lookup('pipe', 'date +%Y-%m-%d_%H%M') }}"
+    report_file: "../reports/automation_report_{{ report_date }}.md"
+
+  tasks:
+    - name: Ensure reports directory exists
+      ansible.builtin.file:
+        path: "../reports"
+        state: directory
+        mode: "0755"
+      delegate_to: localhost
+      run_once: true
+
+    - name: Write consolidated report to reports directory
+      ansible.builtin.copy:
+        dest: "{{ report_file }}"
+        mode: "0644"
+        content: |
+          # NetDevOps Automation Execution Report
+          **Timestamp:** {{ report_date }}
+
+          | Device | Group | Backup Status | Deployment Status | Verification Status |
+          | :--- | :--- | :--- | :--- | :--- |
+          {% for host in ansible_play_hosts_all %}
+
+          | **{{ host }}** | {{ hostvars[host]['group_names'] | join(', ') }} | {{ hostvars[host]['backup_status'] | default('N/A') }} | {{ hostvars[host]['deploy_status'] | default('N/A') }} | {{ hostvars[host]['verify_status'] | default('N/A') }} |
+          {% endfor %}
+      delegate_to: localhost
+      run_once: true
+
+    - name: Display report location
+      ansible.builtin.debug:
+        msg: "Final automation report generated at {{ report_file }}"
+      run_once: true

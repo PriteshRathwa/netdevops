@@ -1,0 +1,15 @@
+---
+interfaces:
+  - name: GigabitEthernet1
+    description: UPLINK-TO-R1
+  - name: GigabitEthernet2
+    description: DOWNLINK-TO-DSWA1
+  - name: GigabitEthernet3
+    description: DOWNLINK-TO-DSWA2
+
+core_peer:
+  interface: GigabitEthernet4
+  description: CORE-PEER-TO-CSW-B
+  ip: 172.16.0.9
+  mask: 255.255.255.252
+  network: 172.16.0.8

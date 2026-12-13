@@ -1,0 +1,15 @@
+! Department Security Policy for {{ inventory_hostname }} ({{ department.name }})
+ip access-list extended {{ department.name }}_IN
+ remark Allow DHCP Discover/Request from clients without an IP yet
+ permit udp any any eq bootps
+ remark Allow ICMP to local SVI gateway
+ permit icmp {{ department.network }} 0.0.0.255 host {{ department.gateway }}
+ remark Allow access to shared IT Servers (VLAN 40)
+ permit ip {{ department.network }} 0.0.0.255 172.16.40.0 0.0.0.255
+ remark Block direct traffic to other internal departments
+ deny ip {{ department.network }} 0.0.0.255 172.16.0.0 0.0.255.255
+ remark Permit external/internet traffic
+ permit ip {{ department.network }} 0.0.0.255 any
+!
+interface Vlan{{ department.vlan_id }}
+ ip access-group {{ department.name }}_IN in
