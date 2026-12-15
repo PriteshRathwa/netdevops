@@ -40,7 +40,7 @@ Progress tracker for the daily network automation labs. Each completed lab has i
 | Day | Lesson | Status / Lab |
 |---:|---|---|
 | 22 | REST API fundamentals | ✅ Complete · [Lab](day-22/readme.md) |
-| 23 | HTTP methods, JSON, and Python Requests | ⬜ Planned |
+| 23 | HTTP methods, JSON, and Python Requests | ✅ Complete · [Lab](day-23/readme.md) |
 | 24 | RESTCONF | ⬜ Planned |
 | 25 | NETCONF | ⬜ Planned |
 | 26 | YANG data models | ⬜ Planned |
@@ -85,3 +85,4 @@ Progress tracker for the daily network automation labs. Each completed lab has i
 ## Tools Used
 
 Cisco Packet Tracer, Containerlab, Cisco Modeling Labs (CML), FRRouting, Python, Netmiko, Paramiko, Ansible, Jinja2
+
