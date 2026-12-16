@@ -41,7 +41,7 @@ Progress tracker for the daily network automation labs. Each completed lab has i
 |---:|---|---|
 | 22 | REST API fundamentals | ✅ Complete · [Lab](day-22/readme.md) |
 | 23 | HTTP methods, JSON, and Python Requests | ✅ Complete · [Lab](day-23/readme.md) |
-| 24 | RESTCONF | ⬜ Planned |
+| 24 | RESTCONF | ✅ Complete · [Lab](day-24/readme.md) |
 | 25 | NETCONF | ⬜ Planned |
 | 26 | YANG data models | ⬜ Planned |
 | 27 | Automating network configuration through APIs | ⬜ Planned |
