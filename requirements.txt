@@ -1,0 +1,7 @@
+netmiko
+paramiko
+requests
+urllib3
+python-dotenv
+ncclient
+xmltodict
