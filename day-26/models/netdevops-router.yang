@@ -1,0 +1,77 @@
+module netdevops-router {
+  yang-version 1.1;
+  namespace "urn:netdevops:params:xml:ns:yang:netdevops-router";
+  prefix ndr;
+
+  import ietf-inet-types {
+    prefix inet;
+  }
+
+  organization "NetDevOps Lab";
+  description "Custom YANG model for Day 26 router profile and loopbacks.";
+
+  revision 2026-12-18 {
+    description "Initial revision.";
+  }
+
+  container router-profile {
+    description "Core router configuration and operational state.";
+
+    leaf hostname {
+      type string {
+        length "1..63";
+      }
+      mandatory true;
+      description "Router hostname.";
+    }
+
+    leaf role {
+      type enumeration {
+        enum spine;
+        enum leaf;
+        enum border;
+      }
+      default leaf;
+      description "Network role of the router.";
+    }
+
+    list loopback {
+      key "id";
+      description "Configured loopback interfaces.";
+
+      leaf id {
+        type uint16 {
+          range "0..1023";
+        }
+        description "Loopback interface number.";
+      }
+
+      leaf ip {
+        type inet:ipv4-address;
+        mandatory true;
+        description "Loopback IPv4 address.";
+      }
+
+      leaf description {
+        type string;
+        description "Optional interface description.";
+      }
+
+      leaf enabled {
+        type boolean;
+        default true;
+        description "Administrative state.";
+      }
+    }
+
+    container oper-state {
+      config false;
+      description "Read-only operational telemetry.";
+
+      leaf uptime-seconds {
+        type uint32;
+        description "System uptime in seconds.";
+      }
+    }
+  }
+}
