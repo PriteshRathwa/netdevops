@@ -2,7 +2,7 @@
 
 Progress tracker for the daily network automation labs. Each completed lab has its own folder and README with implementation details, commands, results, and screenshots.
 
-**Progress: 25 / 56 days complete**
+**Progress: 26 / 56 days complete**
 
 ## Phase 1: Python Network Automation (Days 1–14)
 
@@ -43,7 +43,7 @@ Progress tracker for the daily network automation labs. Each completed lab has i
 | 23 | HTTP methods, JSON, and Python Requests | ✅ Complete · [Lab](day-23/readme.md) |
 | 24 | RESTCONF | ✅ Complete · [Lab](day-24/readme.md) |
 | 25 | NETCONF | ✅ Complete · [Lab](day-25/readme.md) |
-| 26 | YANG data models | ⬜ Planned |
+| 26 | YANG data models | ✅ Complete · [Lab](day-26/readme.md) |
 | 27 | Automating network configuration through APIs | ⬜ Planned |
 | 28 | Network API mini-project | ⬜ Planned |
 
