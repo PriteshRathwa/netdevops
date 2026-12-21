@@ -1,0 +1,86 @@
+global_baseline:
+  domain_name: "lab.local"
+  banner_motd: "AUTHORIZED ACCESS ONLY - Managed by Day 28 NetDevOps API Toolkit"
+  acl:
+    name: "API_MGMT_FILTER"
+    rules:
+      - sequence: 10
+        action: "permit"
+        protocol: "ospf"
+        source: "any"
+        destination: "any"
+      - sequence: 20
+        action: "permit"
+        protocol: "tcp"
+        source: "10.10.20.0"
+        source_wildcard: "0.0.0.255"
+        destination: "any"
+        dst_port: "443"
+      - sequence: 30
+        action: "permit"
+        protocol: "icmp"
+        source: "any"
+        destination: "any"
+      - sequence: 40
+        action: "deny"
+        protocol: "ip"
+        source: "any"
+        destination: "any"
+
+devices:
+  - name: "cat8000v-0"
+    host: "10.10.20.171"
+    restconf_port: 443
+    netconf_port: 830
+    expected_ospf_neighbors: 2
+    ospf:
+      process_id: 1
+      area: 0
+      advertise_networks:
+        - ip: "10.255.28.1"
+          wildcard: "0.0.0.0"
+    interfaces:
+      - name: "Loopback28"
+        type: "iana-if-type:softwareLoopback"
+        description: "Day 28 API Toolkit - Edge Loopback"
+        ip: "10.255.28.1"
+        netmask: "255.255.255.255"
+        enabled: true
+
+  - name: "CSW-A"
+    host: "10.10.20.171"
+    restconf_port: 4431
+    netconf_port: 8301
+    expected_ospf_neighbors: 2
+    ospf:
+      process_id: 1
+      area: 0
+      advertise_networks:
+        - ip: "10.255.28.2"
+          wildcard: "0.0.0.0"
+    interfaces:
+      - name: "Loopback28"
+        type: "iana-if-type:softwareLoopback"
+        description: "Day 28 API Toolkit - Core A Loopback"
+        ip: "10.255.28.2"
+        netmask: "255.255.255.255"
+        enabled: true
+
+  - name: "CSW-B"
+    host: "10.10.20.171"
+    restconf_port: 4432
+    netconf_port: 8302
+    expected_ospf_neighbors: 2
+    ospf:
+      process_id: 1
+      area: 0
+      advertise_networks:
+        - ip: "10.255.28.3"
+          wildcard: "0.0.0.0"
+    interfaces:
+      - name: "Loopback28"
+        type: "iana-if-type:softwareLoopback"
+        description: "Day 28 API Toolkit - Core B Loopback"
+        ip: "10.255.28.3"
+        netmask: "255.255.255.255"
+        enabled: true
