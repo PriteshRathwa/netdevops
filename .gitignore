@@ -16,3 +16,8 @@ authorized_keys
 .venv/
 __pycache__/
 .env
+
+#terraform
+.terraform/
+*.tfstate
+*.tfstate.*
