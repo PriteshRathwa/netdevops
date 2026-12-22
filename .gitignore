@@ -17,7 +17,8 @@ authorized_keys
 __pycache__/
 .env
 
-#terraform
+# Terraform
 .terraform/
 *.tfstate
 *.tfstate.*
+day-29/output/
