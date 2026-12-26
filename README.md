@@ -2,7 +2,7 @@
 
 Progress tracker for the daily network automation labs. Each completed lab has its own folder and README with implementation details, commands, results, and screenshots.
 
-**Progress: 29 / 56 days complete**
+**Progress: 30 / 56 days complete**
 
 ## Phase 1: Python Network Automation (Days 1–14)
 
@@ -52,7 +52,7 @@ Progress tracker for the daily network automation labs. Each completed lab has i
 | Day | Lesson | Status / Lab |
 |---:|---|---|
 | 29 | Terraform fundamentals and state | ✅ Complete · [Lab](day-29/readme.md) |
-| 30 | Terraform providers and resources | ⬜ Planned |
+| 30 | Terraform providers and resources | ✅ Complete · [Lab](day-30/readme.md) |
 | 31 | Azure virtual networks | ⬜ Planned |
 | 32 | Subnets, NSGs, and routing | ⬜ Planned |
 | 33 | Terraform-based network deployment | ⬜ Planned |
