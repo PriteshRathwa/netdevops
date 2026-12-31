@@ -2,7 +2,7 @@
 
 Progress tracker for the daily network automation labs. Each completed lab has its own folder and README with implementation details, commands, results, and screenshots.
 
-**Progress: 31 / 56 days complete**
+**Progress: 32 / 56 days complete**
 
 ## Phase 1: Python Network Automation (Days 1–14)
 
@@ -54,7 +54,7 @@ Progress tracker for the daily network automation labs. Each completed lab has i
 | 29 | Terraform fundamentals and state | ✅ Complete · [Lab](day-29/readme.md) |
 | 30 | Terraform providers and resources | ✅ Complete · [Lab](day-30/readme.md) |
 | 31 | Azure virtual networks | ✅ Complete · [Lab](day-31/readme.md) |
-| 32 | Subnets, NSGs, and routing | ⬜ Planned |
+| 32 | Subnets, NSGs, and routing | ✅ Complete · [Lab](day-32/readme.md) |
 | 33 | Terraform-based network deployment | ⬜ Planned |
 | 34 | Variables, outputs, and modules | ⬜ Planned |
 | 35 | Infrastructure automation project | ⬜ Planned |
@@ -84,5 +84,10 @@ Progress tracker for the daily network automation labs. Each completed lab has i
 
 ## Tools Used
 
-Cisco Packet Tracer, Containerlab, Cisco Modeling Labs (CML), FRRouting, Python, Netmiko, Paramiko, Ansible, Jinja2, Terraform
+* **Lab & Simulation:** Cisco Packet Tracer, Cisco Modeling Labs (CML), Containerlab, Docker, FRRouting
+* **Python & CLI Automation:** Python, Netmiko, Paramiko, NAPALM, Requests
+* **Configuration Management:** Ansible, Jinja2
+* **Model-Driven APIs:** RESTCONF, NETCONF (`ncclient`), YANG (`pyang`)
+* **Cloud & IaC:** Terraform, Microsoft Azure, Azure CLI
+
 
